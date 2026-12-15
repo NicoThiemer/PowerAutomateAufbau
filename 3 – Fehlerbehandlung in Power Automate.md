@@ -1,15 +1,8 @@
 3 – Fehlerbehandlung in Power Automate
-::: secondary
 ## Szenario
 In der Aktion Send an Email wird eine falsche E-Mail-Adresse angegeben. Dieser Fehler wird dabei abgefangen.
-:::
-
-::: secondary
 ## Ziele
 -	Eine Fehlerbehandlung einbauen.
-:::
-
----
 
 ### Aufgabe 1 – Auf Fehler im Flow reagieren
 1. [ ]  Sie sollten noch im Edit-Modus des Workflows sein. Öffnen Sie die Aktion **Do until**, indem Sie auf den kleinen Pfeil in der Aktion klicken.
