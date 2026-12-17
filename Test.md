@@ -1,9 +1,7 @@
 7 – Daten gruppieren
-::: secondary
 ## Szenario
 In diesem Lab werden Sie Daten aus einer Liste gruppieren und diese per E-Mail verschicken.
 
----
 # Aufgabe 1 – Workflow erstellen
 1.  Sie sollten jetzt drei Tabs im Browser offen haben. Ganz links **Microsoft Power Automate | Solution**, dann **Edit your Flow** und rechts davon **Outlook**. Klicken Sie in den ganz linken Tab, **Microsoft Power Automate | Solution**.
 2.  Bestätigen Sie ggf. mit **Done** die Meldung, dass gerade ein Flow editiert wird. 
